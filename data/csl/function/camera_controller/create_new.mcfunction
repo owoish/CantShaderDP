@@ -1,0 +1,3 @@
+summon minecraft:item_display ~ ~ ~ {Tags:["camera_controller","CslCameraController","CslEntity"]}
+data merge entity @e[type=item_display,tag=CslEntity,tag=CslCameraController,tag=camera_controller,limit=1] {item:{id:"apple",count:1,components:{item_model:"camera_controller"}},Rotation:[180,0]}
+scoreboard players operation @e[type=item_display,tag=CslEntity,tag=CslCameraController,tag=camera_controller] CslPlayerID = @s CslPlayerID
