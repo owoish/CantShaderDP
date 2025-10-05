@@ -2,7 +2,6 @@ kill @e[type=item_display,tag=CslCameraController,tag=CslEntity,tag=camera_contr
 say §7↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
 say §7Duplicated Cameras Found. Deleting to generate a new one. 
 say §7Details at csl:error_handler/duplicated_cameras.
-say §7← this baka caused the error btw
 say §7↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
 
 #This error is most probably caused by an unloaded chunk which, somehow, contains a camera controller entity(which is an item display)
