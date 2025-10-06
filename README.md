@@ -28,6 +28,7 @@ running ```/function csl:access_point/player/reset_camera_status``` resets every
 ## Note
 
 It requires the CantShaderRP installed and fabulous graphics enabled to work.
+It will not work if your window is too small.
 
 ## How it works
 I don't know.
