@@ -1,4 +1,4 @@
-execute unless score @s CslPlayerID matches -2147483648..2147483647 run execute store result score @s CslPlayerID run scoreboard players add $Csl CslPlayerID 1
+execute unless score @s CslPlayerID matches -2147483648..2147483647 run function csl:player/main_nested/init
 tag @s add owner
 execute store result score $success var run function csl:player/find_camera
 
@@ -17,4 +17,5 @@ function csl:player/update_camera
 function csl:player/update_screen
 
 tag @e[tag=camera_controller] remove camera_controller
+tag @e[tag=screen_controller] remove screen_controller
 tag @s remove owner
