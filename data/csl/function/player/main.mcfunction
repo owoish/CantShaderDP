@@ -12,6 +12,9 @@ execute if score $success var matches 0 run function csl:screen_controller/creat
 
 execute if score $success var matches 1 as @e[type=item_display,tag=screen_controller,tag=CslEntity,tag=CslScreenController] run function csl:screen_controller/main
 
+function csl:player/update_camera
+
+function csl:player/update_screen
 
 tag @e[tag=camera_controller] remove camera_controller
 tag @s remove owner
